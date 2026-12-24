@@ -9,7 +9,7 @@
         const dark = skyline.querySelectorAll('[aria-pressed="false"]').length;
         status.textContent = dark === 0
             ? 'The whole city is lit. Nice work.'
-            : `${dark} ${dark === 1 ? 'building is' : 'buildings are'} dark. Tap a building to switch its lights.`;
+            : `Tap a building to switch its lights. ${dark} still dark.`;
     }
 
     heights.forEach((height, i) => {
