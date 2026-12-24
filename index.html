@@ -111,13 +111,8 @@
     </footer>
 
     <script src="skyline.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript" src="lib/emailjs/email-4.4.1.min.js"></script>
     <script type="text/javascript">
-        (function() {
-            // REPLACE WITH YOUR PUBLIC KEY
-            emailjs.init("0YP7HyGyaXE_ytqMY");
-        })();
-
         const contactForm = document.getElementById('contact-form');
         const submitBtn = document.getElementById('submit-btn');
         const statusMsg = document.getElementById('status');
@@ -131,8 +126,12 @@
             statusMsg.innerText = '';
             statusMsg.className = '';
 
-            // These IDs must match your EmailJS Dashboard settings
-            emailjs.sendForm('service_rbmcc0s', 'template_qmbdero', this)
+            // The public key and IDs must match your EmailJS Dashboard settings.
+            // Starting from a resolved promise sends a missing library to the error message below.
+            Promise.resolve()
+                .then(() => emailjs.sendForm('service_rbmcc0s', 'template_qmbdero', contactForm, {
+                    publicKey: '0YP7HyGyaXE_ytqMY'
+                }))
                 .then(() => {
                     statusMsg.classList.add('success-msg');
                     statusMsg.innerText = 'Message sent successfully! ✅';
