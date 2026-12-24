@@ -4,95 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404 - Page Not Found</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-main: #09090b;
-            --text-primary: #fafafa;
-            --text-secondary: #a1a1aa;
-            --accent: #ffffff;
-            --border: rgba(255, 255, 255, 0.08);
-            --glass: rgba(9, 9, 11, 0.8);
-        }
-
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif; /* */
-            background-color: var(--bg-main); /* */
-            color: var(--text-primary);
-            margin: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            text-align: center;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .error-container {
-            max-width: 600px;
-            padding: 0 2rem;
-        }
-
-        .error-code {
-            font-size: 8rem;
-            font-weight: 500;
-            line-height: 1;
-            letter-spacing: -0.04em; /* */
-            color: var(--accent);
-            margin-bottom: 2rem;
-        }
-
-        .message-card {
-            background: var(--glass); /* */
-            backdrop-filter: blur(12px);
-            border: 1px solid var(--border); /* */
-            border-radius: 4px;
-            padding: 3rem 2rem;
-        }
-
-        h1 {
-            font-size: 1.1rem; /* Matched logo size */
-            font-weight: 600;
-            margin-bottom: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        p {
-            color: var(--text-secondary); /* */
-            font-size: 1rem;
-            margin-bottom: 2.5rem;
-            line-height: 1.6;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 0.7rem 1.8rem;
-            border-radius: 2px; /* */
-            background: var(--accent);
-            color: #000;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            transition: opacity 0.2s ease;
-        }
-
-        .btn:hover {
-            opacity: 0.8;
-        }
-    </style>
+    <!-- Paths start with / because this page is served for missing addresses at any depth -->
+    <link rel="icon" type="image/png" href="/Images/favicon.png">
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-
-    <div class="error-container">
-        <div class="error-code">404</div>
-        
-        <div class="message-card">
+    <main class="not-found dusk">
+        <div class="not-found-text">
             <h1>Page Not Found</h1>
             <p>The page you are looking for doesn't exist or has been moved to a new location.</p>
-            <a href="index.html" class="btn">BACK TO HOME</a>
+            <a href="/index.html" class="btn btn-light">Back to home</a>
         </div>
-    </div>
-
+        <div class="towers" role="img" aria-label="404 spelled out in lit windows">
+            <svg viewBox="0 0 124 175" aria-hidden="true"><path class="off" d="M34 14h16v17h-16zM54 14h16v17h-16zM94 14h16v17h-16zM34 35h16v17h-16zM54 35h16v17h-16zM94 35h16v17h-16zM34 56h16v17h-16zM54 56h16v17h-16zM94 56h16v17h-16zM14 98h16v17h-16zM34 98h16v17h-16zM54 98h16v17h-16zM94 98h16v17h-16zM14 119h16v17h-16zM34 119h16v17h-16zM54 119h16v17h-16zM94 119h16v17h-16zM14 140h16v17h-16zM34 140h16v17h-16zM54 140h16v17h-16zM94 140h16v17h-16z"/><path class="on" d="M14 14h16v17h-16zM74 14h16v17h-16zM14 35h16v17h-16zM74 35h16v17h-16zM14 56h16v17h-16zM74 56h16v17h-16zM14 77h16v17h-16zM34 77h16v17h-16zM54 77h16v17h-16zM74 77h16v17h-16zM94 77h16v17h-16zM74 98h16v17h-16zM74 119h16v17h-16zM74 140h16v17h-16z"/></svg>
+            <svg viewBox="0 0 124 175" aria-hidden="true"><path class="off" d="M14 14h16v17h-16zM94 14h16v17h-16zM34 35h16v17h-16zM54 35h16v17h-16zM74 35h16v17h-16zM34 56h16v17h-16zM54 56h16v17h-16zM74 56h16v17h-16zM34 77h16v17h-16zM54 77h16v17h-16zM74 77h16v17h-16zM34 98h16v17h-16zM54 98h16v17h-16zM74 98h16v17h-16zM34 119h16v17h-16zM54 119h16v17h-16zM74 119h16v17h-16zM14 140h16v17h-16zM94 140h16v17h-16z"/><path class="on" d="M34 14h16v17h-16zM54 14h16v17h-16zM74 14h16v17h-16zM14 35h16v17h-16zM94 35h16v17h-16zM14 56h16v17h-16zM94 56h16v17h-16zM14 77h16v17h-16zM94 77h16v17h-16zM14 98h16v17h-16zM94 98h16v17h-16zM14 119h16v17h-16zM94 119h16v17h-16zM34 140h16v17h-16zM54 140h16v17h-16zM74 140h16v17h-16z"/></svg>
+            <svg viewBox="0 0 124 175" aria-hidden="true"><path class="off" d="M34 14h16v17h-16zM54 14h16v17h-16zM94 14h16v17h-16zM34 35h16v17h-16zM54 35h16v17h-16zM94 35h16v17h-16zM34 56h16v17h-16zM54 56h16v17h-16zM94 56h16v17h-16zM14 98h16v17h-16zM34 98h16v17h-16zM54 98h16v17h-16zM94 98h16v17h-16zM14 119h16v17h-16zM34 119h16v17h-16zM54 119h16v17h-16zM94 119h16v17h-16zM14 140h16v17h-16zM34 140h16v17h-16zM54 140h16v17h-16zM94 140h16v17h-16z"/><path class="on" d="M14 14h16v17h-16zM74 14h16v17h-16zM14 35h16v17h-16zM74 35h16v17h-16zM14 56h16v17h-16zM74 56h16v17h-16zM14 77h16v17h-16zM34 77h16v17h-16zM54 77h16v17h-16zM74 77h16v17h-16zM94 77h16v17h-16zM74 98h16v17h-16zM74 119h16v17h-16zM74 140h16v17h-16z"/></svg>
+        </div>
+    </main>
 </body>
 </html>

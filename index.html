@@ -4,151 +4,149 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SimplerGames</title>
+    <meta name="description" content="Crafting welcoming, delightful and refreshingly uncomplicated games.">
+    <link rel="icon" type="image/png" href="Images/favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo">Simpler Games</div>
+        <nav aria-label="Main">
+            <a href="index.html" class="logo">Simpler Games</a>
             <div class="links">
-                <a href="index.html">Home</a>
+                <a href="#games">Games</a>
+                <a href="#contact">Contact</a>
             </div>
         </nav>
     </header>
 
-    <section class="hero">
-        <h1>Easy to play. Impossible not to love.</h1>
-        <p>Crafting welcoming, delightful and refreshingly uncomplicated Games.</p>
+    <main>
+    <section class="hero dusk">
+        <div class="hero-text">
+            <h1>Easy to play. Impossible not to love.</h1>
+            <p>Crafting welcoming, delightful and refreshingly uncomplicated games.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.ML93.BreakIt" class="btn btn-light">Play BreakIt!</a>
+        </div>
+        <div class="skyline">
+            <div class="sun"></div>
+            <svg class="far-buildings" viewBox="0 0 1280 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 260V120H70V60H150V140H220V30H290V100H380V70H450V150H540V90H610V20H626V0H634V20H650V90H720V130H800V50H870V110H960V80H1030V150H1100V40H1180V100H1280V260Z"/></svg>
+            <div class="buildings" id="buildings"></div>
+        </div>
+    </section>
+    <p class="skyline-status" id="skyline-status" role="status"></p>
+
+    <section id="games">
+        <h2 class="games-title band">Our Featured Games</h2>
+
+        <article class="game band">
+            <img src="Images/breakit.webp" alt="BreakIt! hammer on a bright blue burst">
+            <div class="game-info">
+                <p class="game-category">Casual Game</p>
+                <h3>BreakIt!</h3>
+                <p class="game-description">A calming destruction game where you break objects to melt away your stress. Peaceful vibes. Satisfying smashes. Total relaxation in a chaotic world.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.ML93.BreakIt" class="btn">Get it on Google Play</a>
+            </div>
+        </article>
+
+        <article class="game band">
+            <img src="Images/electrify.svg" alt="Illustration of a lightning bolt powering a city">
+            <div class="game-info">
+                <p class="game-category">Puzzle Game</p>
+                <h3>Electrify!</h3>
+                <p class="game-description">A puzzle game where players have to connect power to cities in increasingly difficult situations.</p>
+                <p class="game-status">Coming soon</p>
+            </div>
+        </article>
+
+        <article class="game band">
+            <img src="Images/nyc-digital-twin.svg" alt="Illustration of the New York skyline, half real and half wireframe">
+            <div class="game-info">
+                <p class="game-category">Digital Twin</p>
+                <h3>New York City - Digital Twin</h3>
+                <p class="game-status">Coming soon</p>
+            </div>
+        </article>
     </section>
 
-    <section class="section">
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2rem; padding: 0 2rem;">
-            <div>
-                <span class="game-category">Latest Releases</span>
-                <h2 style="font-size: 2.5rem; font-weight: 800;">Our Featured Games</h2>
-            </div>
+    <section class="experience band">
+        <h2>Our Team has Experience From Industry Giants</h2>
+        <ul>
+            <li>Ludia</li>
+            <li>Behaviour Interactive</li>
+            <li>CAE</li>
+            <li>Unity</li>
+            <li>Capgemini</li>
+        </ul>
+    </section>
+
+    <section class="contact band" id="contact">
+        <div>
+            <h2>Let’s build something legendary.</h2>
+            <p class="contact-lead">Ready to turbocharge your experience? Send us a message.</p>
         </div>
 
-        <div class="games-scroll-container">
-            <div class="game-card">
-                <img src="Images/NewBreakItIcon.png" alt="BreakIt" class="game-img">
-                <div class="game-info">
-                    <span class="game-category">Casual Game</span>
-                    <h3>BreakIt!</h3>
-                    <p>A calming destruction game where you break objects to melt away your stress. Peaceful vibes. Satisfying smashes. Total relaxation in a chaotic world.</p>
-                    <a href="https://play.google.com/store/apps/details?id=com.ML93.BreakIt" class="btn btn-small">View Details</a>
+        <div>
+            <form id="contact-form">
+                <div>
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="John Doe" required>
                 </div>
-            </div>
-
-            <div class="game-card">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Learning_Curve_--_Coming_Soon_Placeholder_%28cropped%29.png" alt="Upcoming Title" class="game-img">
-                <div class="game-info">
-                    <span class="game-category">Puzzle Game</span>
-                    <h3>Electrify!</h3>
-                    <p>A puzzle game where players have to connect power to cities in increasingly difficult situation.</p>
+                <div>
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="john.doe@gmail.com" required>
                 </div>
-            </div>
-
-            <div class="game-card">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Learning_Curve_--_Coming_Soon_Placeholder_%28cropped%29.png" alt="Upcoming Title" class="game-img">
-                <div class="game-info">
-                    <span class="game-category">Digital Twin</span>
-                    <h3>New York City - Digital Twin</h3>
-                    <p>Coming Soon.</p>
+                <div>
+                    <label for="contact-message">Message</label>
+                    <textarea rows="4" id="contact-message" name="message" placeholder="How can we help?" required></textarea>
                 </div>
-            </div>
+                <button type="submit" id="submit-btn" class="btn">Send Message</button>
+            </form>
+            <div id="status" role="status"></div>
         </div>
     </section>
-
-    <section class="experience-section">
-        <h4>Our Team has Experience From Industry Giants</h4>
-        <div class="logo-cloud">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Avatar_Ludia_Citron.png" alt="Ludia" class="logo-item">
-            
-            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Behaviour_Interactive_logo.svg" alt="Behaviour Interactive" class="logo-item">
-            
-            <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/CAE_Inc_Logo.svg" alt="CAE" class="logo-item">
-            
-            <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Unity_Technologies_logo.svg" alt="Unity" class="logo-item">
-            
-            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Capgemini_201x_logo.svg" alt="Capgemini" class="logo-item">
-        </div>
-    </section>
-
-    <section class="section" id="contact">
-        <div class="contact-split">
-            <div class="contact-info">
-                <h2>Let’s build something <br>legendary.</h2>
-                <p style="color: var(--text-secondary); margin-bottom: 3rem; font-size: 1.2rem;">
-                    Ready to turbocharge your experience? Send us a message.
-                </p>
-            </div>
-
-            <div class="contact-form-card">
-                <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-                <form id="contact-form">
-                    <div class="form-group">
-                        <label style="font-size: 0.8rem; font-weight: 600;">Name</label>
-                        <input type="text" name="name" placeholder="John Doe" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label style="font-size: 0.8rem; font-weight: 600;">Email</label>
-                    <input type="email" name="email" placeholder="john.doe@gmail.com" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label style="font-size: 0.8rem; font-weight: 600;">Message</label>
-                        <textarea rows="4" name="message" placeholder="How can we help?" required></textarea>
-                    </div>
-                    <button type="submit" id="submit-btn" class="btn" style="width: 100%; border: none; cursor: pointer; margin-top: 1rem;">
-                        Send Message</button>
-                </form>
-                <div id="status"></div>
-
-                <script type="text/javascript">
-                    (function() {
-                        // REPLACE WITH YOUR PUBLIC KEY
-                        emailjs.init("0YP7HyGyaXE_ytqMY");
-                    })();
-
-                    const contactForm = document.getElementById('contact-form');
-                    const submitBtn = document.getElementById('submit-btn');
-                    const statusMsg = document.getElementById('status');
-
-                    contactForm.addEventListener('submit', function(event) {
-                        event.preventDefault();
-
-                        // Visual feedback
-                        submitBtn.disabled = true;
-                        submitBtn.innerText = 'Sending...';
-                        statusMsg.innerText = '';
-                        statusMsg.className = '';
-
-                        // These IDs must match your EmailJS Dashboard settings
-                        emailjs.sendForm('service_rbmcc0s', 'template_qmbdero', this)
-                            .then(() => {
-                                statusMsg.classList.add('success-msg');
-                                statusMsg.innerText = 'Message sent successfully! ✅';
-                                contactForm.reset();
-                            })
-                            .catch((error) => {
-                                statusMsg.classList.add('error-msg');
-                                statusMsg.innerText = 'Something went wrong. Please try again.';
-                                console.error('EmailJS Error:', error);
-                            })
-                            .finally(() => {
-                                submitBtn.disabled = false;
-                                submitBtn.innerText = 'Send Message';
-                            });
-                    });
-                </script>
-            </div>
-        </div>
-    </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 SimplerGames. <a href="privacy.html" style="color: inherit; margin-left:15px;">Privacy Policy</a></p>
+        <span>&copy; 2026 SimplerGames.</span>
+        <a href="privacy.html">Privacy Policy</a>
     </footer>
+
+    <script src="skyline.js"></script>
+    <script type="text/javascript" src="lib/emailjs/email-4.4.1.min.js"></script>
+    <script type="text/javascript">
+        const contactForm = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const statusMsg = document.getElementById('status');
+
+        contactForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            // Visual feedback
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'Sending...';
+            statusMsg.innerText = '';
+            statusMsg.className = '';
+
+            // The public key and IDs must match your EmailJS Dashboard settings.
+            // Starting from a resolved promise sends a missing library to the error message below.
+            Promise.resolve()
+                .then(() => emailjs.sendForm('service_rbmcc0s', 'template_qmbdero', contactForm, {
+                    publicKey: '0YP7HyGyaXE_ytqMY'
+                }))
+                .then(() => {
+                    statusMsg.classList.add('success-msg');
+                    statusMsg.innerText = 'Message sent successfully! ✅';
+                    contactForm.reset();
+                })
+                .catch((error) => {
+                    statusMsg.classList.add('error-msg');
+                    statusMsg.innerText = 'Something went wrong. Please try again.';
+                    console.error('EmailJS Error:', error);
+                })
+                .finally(() => {
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = 'Send Message';
+                });
+        });
+    </script>
 </body>
 </html>
